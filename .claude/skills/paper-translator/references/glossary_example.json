@@ -1,0 +1,459 @@
+{
+ "_meta": "PaperTranslator glossary — the single source of truth for term renderings. Edit `zh`/`accept` per project; `strict` forbids variant drift; `keep` means keep the Latin name verbatim; `blacklist` lists forbidden renderings. Minor part-of-speech variants belong in `accept`.",
+ "terms": [
+  {
+   "en": [
+    "benign leakage"
+   ],
+   "zh": "良性泄漏",
+   "accept": [
+    "良性泄漏"
+   ],
+   "strict": true,
+   "blacklist": [
+    "善良泄漏",
+    "有益泄漏",
+    "良性泄露"
+   ]
+  },
+  {
+   "en": [
+    "leakage",
+    "leakages",
+    "leak"
+   ],
+   "zh": "泄漏",
+   "accept": [
+    "泄漏"
+   ],
+   "strict": true,
+   "blacklist": [
+    "泄露",
+    "漏水",
+    "漏出"
+   ]
+  },
+  {
+   "en": [
+    "sufficiency"
+   ],
+   "zh": "充分性",
+   "accept": [
+    "充分性"
+   ],
+   "strict": true,
+   "blacklist": [
+    "充足性",
+    "足够性"
+   ]
+  },
+  {
+   "en": [
+    "localisation",
+    "localization",
+    "localisaton"
+   ],
+   "zh": "局部化",
+   "accept": [
+    "局部化"
+   ],
+   "strict": true,
+   "blacklist": [
+    "本地化",
+    "定位化"
+   ]
+  },
+  {
+   "en": [
+    "intervenability"
+   ],
+   "zh": "可干预性",
+   "accept": [
+    "可干预性"
+   ],
+   "strict": true,
+   "blacklist": [
+    "可插入性",
+    "可介入性"
+   ]
+  },
+  {
+   "en": [
+    "intervention harm"
+   ],
+   "zh": "干预危害",
+   "accept": [
+    "干预危害"
+   ],
+   "strict": true,
+   "blacklist": [
+    "干预伤害",
+    "干预损害"
+   ]
+  },
+  {
+   "en": [
+    "endpoint intervention harm",
+    "endpoint harm",
+    "full intervention harm",
+    "full harm"
+   ],
+   "zh": "终点干预危害",
+   "accept": [
+    "终点干预危害",
+    "终点危害"
+   ],
+   "strict": false
+  },
+  {
+   "en": [
+    "partial intervention harm",
+    "partial harm"
+   ],
+   "zh": "部分干预危害",
+   "accept": [
+    "部分干预危害",
+    "部分危害"
+   ],
+   "strict": false
+  },
+  {
+   "en": [
+    "monotonic intervention loss",
+    "monotonic intervention",
+    "monotonicity",
+    "monotonic"
+   ],
+   "zh": "单调",
+   "accept": [
+    "单调"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "residual"
+   ],
+   "zh": "残差",
+   "accept": [
+    "残差"
+   ],
+   "strict": true,
+   "blacklist": [
+    "剩余",
+    "残余"
+   ]
+  },
+  {
+   "en": [
+    "residual pathway",
+    "residual pathways"
+   ],
+   "zh": "残差通路",
+   "accept": [
+    "残差通路"
+   ],
+   "strict": false
+  },
+  {
+   "en": [
+    "stop-gradient",
+    "stop gradient"
+   ],
+   "zh": "停止梯度",
+   "accept": [
+    "停止梯度"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "shortcut learning"
+   ],
+   "zh": "捷径学习",
+   "accept": [
+    "捷径学习"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "out-of-distribution",
+    "OOD"
+   ],
+   "zh": "分布外",
+   "accept": [
+    "分布外",
+    "OOD"
+   ],
+   "strict": false
+  },
+  {
+   "en": [
+    "mutual information"
+   ],
+   "zh": "互信息",
+   "accept": [
+    "互信息"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "task risk"
+   ],
+   "zh": "任务风险",
+   "accept": [
+    "任务风险"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "task loss"
+   ],
+   "zh": "任务损失",
+   "accept": [
+    "任务损失"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "task accuracy"
+   ],
+   "zh": "任务准确率",
+   "accept": [
+    "任务准确率",
+    "任务精度"
+   ],
+   "strict": false
+  },
+  {
+   "en": [
+    "concept encoder"
+   ],
+   "zh": "概念编码器",
+   "accept": [
+    "概念编码器"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "task predictor",
+    "label predictor"
+   ],
+   "zh": "任务预测器",
+   "accept": [
+    "任务预测器",
+    "标签预测器"
+   ],
+   "strict": false
+  },
+  {
+   "en": [
+    "concept representation",
+    "concept representations"
+   ],
+   "zh": "概念表示",
+   "accept": [
+    "概念表示"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "concept intervention",
+    "concept interventions"
+   ],
+   "zh": "概念干预",
+   "accept": [
+    "概念干预"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "intervention trajectory",
+    "intervention trajectories",
+    "intervention path",
+    "intervention paths",
+    "intervention edge",
+    "intervention edges"
+   ],
+   "zh": "干预轨迹",
+   "accept": [
+    "干预轨迹",
+    "干预路径",
+    "干预边"
+   ],
+   "strict": false
+  },
+  {
+   "en": [
+    "harmful-path prevalence",
+    "harmful path prevalence"
+   ],
+   "zh": "有害路径占比",
+   "accept": [
+    "有害路径占比"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "stratum",
+    "strata"
+   ],
+   "zh": "分层",
+   "accept": [
+    "分层"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "incompleteness",
+    "incomplete"
+   ],
+   "zh": "不完整性",
+   "accept": [
+    "不完整性",
+    "不完整"
+   ],
+   "strict": false
+  },
+  {
+   "en": [
+    "two-sided t-test"
+   ],
+   "zh": "双侧 t 检验",
+   "accept": [
+    "双侧 t 检验",
+    "双侧t检验"
+   ],
+   "strict": false
+  },
+  {
+   "en": [
+    "concept-based model",
+    "concept-based models",
+    "concept based model"
+   ],
+   "zh": "基于概念的模型",
+   "accept": [
+    "基于概念的模型"
+   ],
+   "strict": true
+  },
+  {
+   "en": [
+    "Concept Bottleneck Model",
+    "Concept Bottleneck Models",
+    "CBM",
+    "CBMs"
+   ],
+   "zh": "CBM",
+   "accept": [
+    "CBM",
+    "CBMs",
+    "Concept Bottleneck Model",
+    "Concept Bottleneck Models"
+   ],
+   "keep": true,
+   "strict": false,
+   "blacklist": [
+    "概念瓶颈模型"
+   ]
+  },
+  {
+   "en": [
+    "Hybrid CBM",
+    "Hybrid CBMs"
+   ],
+   "zh": "Hybrid CBM",
+   "accept": [
+    "Hybrid CBM",
+    "Hybrid CBMs"
+   ],
+   "keep": true,
+   "strict": true,
+   "blacklist": [
+    "混合 CBM",
+    "混合概念瓶颈模型"
+   ]
+  },
+  {
+   "en": [
+    "Concept Embedding Model",
+    "Concept Embedding Models",
+    "CEM",
+    "CEMs"
+   ],
+   "zh": "CEM",
+   "accept": [
+    "CEM",
+    "CEMs",
+    "Concept Embedding Model",
+    "Concept Embedding Models"
+   ],
+   "keep": true,
+   "strict": false,
+   "blacklist": [
+    "概念嵌入模型"
+   ]
+  },
+  {
+   "en": [
+    "IntCEM",
+    "IntCEMs"
+   ],
+   "zh": "IntCEM",
+   "accept": [
+    "IntCEM"
+   ],
+   "keep": true
+  },
+  {
+   "en": [
+    "D-CRM"
+   ],
+   "zh": "D-CRM",
+   "accept": [
+    "D-CRM"
+   ],
+   "keep": true
+  },
+  {
+   "en": [
+    "CUB"
+   ],
+   "zh": "CUB",
+   "accept": [
+    "CUB"
+   ],
+   "keep": true
+  },
+  {
+   "en": [
+    "AwA2"
+   ],
+   "zh": "AwA2",
+   "accept": [
+    "AwA2"
+   ],
+   "keep": true
+  },
+  {
+   "en": [
+    "CIFAR10"
+   ],
+   "zh": "CIFAR10",
+   "accept": [
+    "CIFAR10"
+   ],
+   "keep": true
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+# ---- generated outputs / intermediates (do not commit) ----
+/out/
+/work/
+
+# ---- sample input: bring your own paper (not distributed) ----
+/example/
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- generated font subsets ----
+**/fonts/*.otf
+**/fonts/*.ttf
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/
