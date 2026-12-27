@@ -17,10 +17,10 @@ content. Three qualities are non-negotiable:
 3. **Symbols untouched** — equations, inline math, variable names and citations
    keep their original form. We never re-typeset math.
 
-> **Agent-agnostic.** This skill is not tied to Claude Code. It is a portable
-> `SKILL.md` + plain-Python CLI toolkit usable by **Claude Code, OpenAI Codex,
-> Cursor, or any agent** (see `AGENTS.md` at the repo root). The workflow —
-> extract → glossary → translate → check → render — is the same everywhere.
+> **Agent-agnostic.** This skill is not tied to any single coding agent. It is a
+> portable `SKILL.md` + plain-Python CLI toolkit usable by **Codex, Cursor, or any
+> agent** (see `AGENTS.md` at the repo root). The workflow — extract → glossary →
+> translate → check → render — is the same everywhere.
 
 ## How it achieves layout fidelity
 

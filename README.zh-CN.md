@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Agents](https://img.shields.io/badge/Agents-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-7a5cff)](#-快速开始)
+[![Agents](https://img.shields.io/badge/Agents-Codex%20%C2%B7%20Cursor%20%C2%B7%20CLI-7a5cff)](#-快速开始)
 [![Outputs](https://img.shields.io/badge/Outputs-PDF%20%C2%B7%20DOCX%20%C2%B7%20Markdown%20%C2%B7%20HTML-2ea44f)](#-输出一览)
 [![Math](https://img.shields.io/badge/Math-原生%20OMML%20%C2%B7%20LaTeX-orange)](#-为什么需要它)
 
@@ -16,7 +16,7 @@
 
 ---
 
-一个可移植的 **agent 技能（skill）**（**Claude Code** · **OpenAI Codex** · **Cursor** · 纯 **CLI**），把学术论文 PDF 转译为译文，同时**不破坏公式、排版与术语** —— 输出排版保真的 PDF、带原生 Word 公式的可编辑 DOCX，以及渲染 LaTeX 公式的 Markdown / HTML。
+一个可移植的 **agent 技能（skill）**（可用于 **OpenAI Codex**、**Cursor**、**任意 agent**，或作为纯 **Python CLI**），把学术论文 PDF 转译为译文，同时**不破坏公式、排版与术语** —— 输出排版保真的 PDF、带原生 Word 公式的可编辑 DOCX，以及渲染 LaTeX 公式的 Markdown / HTML。
 
 作者：[@qingmuhe](https://github.com/qingmuhe)，MIT 许可。
 
@@ -43,20 +43,18 @@
 
 ## 🚀 快速开始
 
-技能位于 [`​.claude/skills/paper-translator/`](.claude/skills/paper-translator/)；它是 Claude Code 技能，也可被任意其它 agent 使用（脚本均为普通 Python CLI）。
+技能位于 [`skill/`](skill/) —— 一个自包含目录，任意 agent 可用，也可作为纯 Python CLI。
 
-### Claude Code
-把本仓库作为项目时会自动发现 —— 直接说“把这篇 PDF 论文翻译成中文”（或运行 `/paper-translator`）。全局安装：
+### 任意 agent / 技能加载器
+让 agent 读取 [`AGENTS.md`](AGENTS.md) 与 [`skill/SKILL.md`](skill/SKILL.md)，或把该目录拷入你的 agent 技能目录：
 ```bash
-cp -r .claude/skills/paper-translator ~/.claude/skills/
+cp -r skill/ <your-agent-skills-dir>/paper-translator/
 ```
-
-### Codex / Cursor / 其它 agent
-让 agent 读取 [`AGENTS.md`](AGENTS.md) 与 [`SKILL.md`](.claude/skills/paper-translator/SKILL.md)。工作流与 agent 无关：**提取 → 术语表 → 翻译 → 校验 → 渲染**。
+工作流与 agent 无关：**提取 → 术语表 → 翻译 → 校验 → 渲染**。
 
 ### 纯命令行
 ```bash
-S=.claude/skills/paper-translator/scripts
+S=skill/scripts
 python $S/pt_extract.py       paper.pdf -o work/blocks.json --pages 1-10
 python $S/pt_make_template.py --blocks work/blocks.json --out work/translations.template.json --source-list work/source.txt
 #      …填写 work/translations.json（每条的 text；显示公式填 equations[id].latex）…
@@ -84,7 +82,7 @@ pip install latex2mathml mathml2omml        # 可选：生成原生可编辑 Wor
 ## 📁 仓库结构
 
 ```
-.claude/skills/paper-translator/
+skill/
 ├── SKILL.md                 # 完整工作流（给 agent 的说明）
 ├── scripts/
 │   ├── pt_core.py           # 提取 + PDF 叠译 + 裁图
